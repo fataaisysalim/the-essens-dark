@@ -1,0 +1,16 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gbeard" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f1016"/>
+      <stop offset="100%" stop-color="#202433"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1f28"/>
+      <stop offset="100%" stop-color="#0b0b11"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#gbeard)"/>
+  <path d="M120 420 C140 320 220 220 320 200 C420 180 540 240 600 320 C660 400 680 500 640 520 C600 540 520 480 440 420 C360 360 280 300 220 320 C160 340 120 400 120 420 Z" fill="url(#hair)" opacity="0.8"/>
+  <path d="M260 220 C300 160 380 140 460 170 C540 200 600 280 580 340 C500 320 420 300 340 320 C260 340 200 380 180 420 C160 400 180 280 260 220 Z" fill="#d9ab6b" opacity="0.3"/>
+  <path d="M340 400 C360 340 420 320 460 340 C500 360 520 420 500 460 C460 460 400 440 360 440 Z" fill="#c88a4e" opacity="0.35"/>
+</svg>
