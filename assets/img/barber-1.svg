@@ -1,0 +1,21 @@
+<svg width="640" height="800" viewBox="0 0 640 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151720"/>
+      <stop offset="100%" stop-color="#0d0e13"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c89862"/>
+      <stop offset="100%" stop-color="#a06e44"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" rx="36" fill="url(#bg)"/>
+  <circle cx="320" cy="240" r="140" fill="#1f2230"/>
+  <path d="M220 560 C220 460 270 400 320 400 C370 400 420 460 420 560 L420 620 C420 660 360 680 320 680 C280 680 220 660 220 620 Z" fill="#262a39"/>
+  <circle cx="320" cy="260" r="110" fill="url(#skin)"/>
+  <path d="M240 240 C250 200 280 170 320 170 C360 170 390 200 400 240 Z" fill="#1a1d29"/>
+  <path d="M260 290 C270 300 290 310 320 310 C350 310 370 300 380 290 C360 330 340 360 320 360 C300 360 280 330 260 290 Z" fill="#1a1d29"/>
+  <ellipse cx="280" cy="250" rx="18" ry="20" fill="#0c0d11"/>
+  <ellipse cx="360" cy="250" rx="18" ry="20" fill="#0c0d11"/>
+  <path d="M280 330 C300 340 340 340 360 330 C350 350 340 370 320 370 C300 370 290 350 280 330 Z" fill="#7f5034" opacity="0.6"/>
+</svg>

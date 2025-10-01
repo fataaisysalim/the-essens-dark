@@ -1,0 +1,21 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gdetail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c0d13"/>
+      <stop offset="100%" stop-color="#1d1f2a"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8f9bb0"/>
+      <stop offset="100%" stop-color="#d6d9e2"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#362317"/>
+      <stop offset="100%" stop-color="#7f5130"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#gdetail)"/>
+  <path d="M200 460 C200 360 260 260 360 240 C460 220 600 280 660 360 C720 440 700 520 640 540 C580 560 480 520 400 500 C320 480 240 480 200 500 Z" fill="#0a0b10" opacity="0.8"/>
+  <rect x="260" y="220" width="360" height="70" rx="20" transform="rotate(15 260 220)" fill="url(#blade)" opacity="0.9"/>
+  <rect x="200" y="320" width="180" height="80" rx="40" transform="rotate(25 200 320)" fill="url(#leather)"/>
+  <path d="M300 260 C320 220 380 200 440 210 C500 220 560 260 580 300 C520 280 460 280 400 300 C340 320 300 340 260 360 C260 320 280 280 300 260 Z" fill="#d6a162" opacity="0.4"/>
+</svg>

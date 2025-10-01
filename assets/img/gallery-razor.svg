@@ -1,0 +1,22 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grazor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101018"/>
+      <stop offset="100%" stop-color="#202030"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d7d7de"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9c9ca6"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1c24"/>
+      <stop offset="100%" stop-color="#07070a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#grazor)"/>
+  <path d="M160 440 C180 360 240 300 320 280 C400 260 500 300 580 360 C660 420 720 500 680 520 C640 540 520 500 440 460 C360 420 260 380 200 400 C140 420 160 440 160 440 Z" fill="#0e0f16" opacity="0.8"/>
+  <rect x="300" y="200" width="320" height="80" rx="18" transform="rotate(-12 300 200)" fill="url(#metal)" opacity="0.9"/>
+  <rect x="180" y="260" width="220" height="80" rx="36" transform="rotate(-18 180 260)" fill="url(#handle)"/>
+  <path d="M220 260 C240 220 300 200 340 210 C380 220 410 260 400 300 C360 300 300 280 260 300 Z" fill="#dba463" opacity="0.35"/>
+</svg>
